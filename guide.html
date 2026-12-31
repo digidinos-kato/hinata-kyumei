@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <script>
-try{ var s = JSON.parse(localStorage.getItem('hinata-kyumei-v1') || '{}'); if (s.theme === 'light' || s.theme === 'dark') document.documentElement.setAttribute('data-theme', s.theme); }catch(e){}
+try{ var s = JSON.parse(localStorage.getItem('hinata-kyumei-v1') || '{}'); s.theme = localStorage.getItem('hinata-kyumei-v1:theme') || s.theme; if (s.theme === 'light' || s.theme === 'dark') document.documentElement.setAttribute('data-theme', s.theme); }catch(e){}
 </script>
 <style>
 :root{
